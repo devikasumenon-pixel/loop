@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Waste Tracking App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>♻️ Waste Tracking App</h1>
+
+    <p>Select a waste item to know how to dispose it:</p>
+
+    <select id="wasteItem">
+        <option value="">-- Choose Item --</option>
+        <option value="plastic">Plastic Bottle</option>
+        <option value="banana">Banana Peel</option>
+        <option value="glass">Glass Bottle</option>
+        <option value="chip">Chip Packet</option>
+        <option value="styrofoam">Styrofoam</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="checkWaste()">Check Disposal</button>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
